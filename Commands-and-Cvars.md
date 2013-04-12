@@ -7,6 +7,7 @@
 * `set sv_botDebug true`
 * `set cg_drawSelectedPath true`
 * `set host_timeScale <0.1 ... 100.0>`
+* `set lua_warningsAsErrors true`
 
 # Development commands
 
