@@ -19,6 +19,13 @@
 
 * set teambotmanager_legion <team name>
 * set teambotmanager_hellbourne <team name>
+* set teambotmanager_mode <1v1 | something else>
+
+# Replay recording
+
+* To start replay write: ReplayRecordStart <name_of_replay.honreplay>
+* To enable autosave: set sv_autosaveReplay true
+* To manually stop replay recording and save it: ReplayRecordStop
 
 # Fun etc
 
