@@ -1,3 +1,4 @@
+
 # Console opens
 
 * `Ctrl+F8`
