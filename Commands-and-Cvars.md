@@ -1,3 +1,6 @@
+# Console opens
+`Ctrl+F8`
+
 # Development Cvars
 
 * `set host_dynamicResReload true`
