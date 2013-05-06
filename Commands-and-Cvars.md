@@ -1,7 +1,4 @@
-
-# Console opens
-
-* `Ctrl+F8`
+`Ctrl+F8` opens console.
 
 # Development Cvars
 
