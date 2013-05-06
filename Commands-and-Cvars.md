@@ -1,6 +1,6 @@
 # Console opens
 
-`Ctrl+F8`
+* `Ctrl+F8`
 
 # Development Cvars
 
