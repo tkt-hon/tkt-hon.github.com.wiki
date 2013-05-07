@@ -36,4 +36,4 @@
 
 # Useful stuff from forums:
 
-(Development)[http://forums.heroesofnewerth.com/showthread.php?491207-Recommendations-on-bot-testing-development]
+http://forums.heroesofnewerth.com/showthread.php?491207-Recommendations-on-bot-testing-development
