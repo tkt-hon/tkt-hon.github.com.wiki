@@ -33,3 +33,7 @@
 # Fun etc
 
 * `set _microStore_tauntUnlocked true`
+
+# Useful stuff from forums:
+
+(Development)[http://forums.heroesofnewerth.com/showthread.php?491207-Recommendations-on-bot-testing-development]
