@@ -23,14 +23,14 @@
 * `set teambotmanager_legion <team name>`
 * `set teambotmanager_hellbourne <team name>`
 
-    `BindImpulse game SPACE Cmd "ServerPause"`
-    `BindImpulse game SHIFT+SPACE Cmd "\"ServerUnpause\""`
-    `BindImpulse game SUBTRACT Cmd "\"LevelMax"`
-    `BindImpulse game NUM0 Cmd "\"go\""`
-    `BindImpulse game NUM4 Cmd "host_timescale 0.1;cam_scrollSpeed 30000.0000"`
-    `BindImpulse game NUM7 Cmd "host_timescale 0.5;cam_scrollSpeed 6000.0000"`
-    `BindImpulse game NUM8 Cmd "host_timescale 1;cam_scrollSpeed 3000.0000"`
-    `BindImpulse game NUM9 Cmd "host_timescale 10;cam_scrollSpeed 300.0000"`
+* `BindImpulse game SPACE Cmd "ServerPause"`
+* `BindImpulse game SHIFT+SPACE Cmd "\"ServerUnpause\""`
+* `BindImpulse game SUBTRACT Cmd "\"LevelMax"`
+* `BindImpulse game NUM0 Cmd "\"go\""`
+* `BindImpulse game NUM4 Cmd "host_timescale 0.1;cam_scrollSpeed 30000.0000"`
+* `BindImpulse game NUM7 Cmd "host_timescale 0.5;cam_scrollSpeed 6000.0000"`
+* `BindImpulse game NUM8 Cmd "host_timescale 1;cam_scrollSpeed 3000.0000"`
+* `BindImpulse game NUM9 Cmd "host_timescale 10;cam_scrollSpeed 300.0000"`
 
 # Replay recording
 
